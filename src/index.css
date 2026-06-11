@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Geist:wght@400;500;600&display=swap");
+
+@theme {
+  --color-background: #131315;
+  --color-surface-dim: #131315;
+  --color-surface-bright: #39393b;
+  --color-surface-container-lowest: #0e0e10;
+  --color-surface-container-low: #1c1b1d;
+  --color-surface-container: #201f22;
+  --color-surface-container-high: #2a2a2c;
+  --color-surface-container-highest: #353437;
+  --color-on-surface: #e5e1e4;
+  --color-on-surface-variant: #e6bdb8;
+  --color-inverse-surface: #e5e1e4;
+  --color-inverse-on-surface: #313032;
+  --color-outline: #ac8884;
+  --color-outline-variant: #5c403c;
+  --color-surface-tint: #ffb4ab;
+  --color-primary: #ffb4ab;
+  --color-on-primary: #690005;
+  --color-primary-container: #dc2626;
+  --color-on-primary-container: #fff6f5;
+  --color-inverse-primary: #bf0715;
+  --color-secondary: #ffb95f;
+  --color-on-secondary: #472a00;
+  --color-secondary-container: #ee9800;
+  --color-on-secondary-container: #5b3800;
+  --color-tertiary: #89ceff;
+  --color-on-tertiary: #00344d;
+  --color-tertiary-container: #0079ad;
+  --color-on-tertiary-container: #f3f8ff;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-primary-fixed: #ffdad6;
+  --color-primary-fixed-dim: #ffb4ab;
+  --color-on-primary-fixed: #410002;
+  --color-on-primary-fixed-variant: #93000b;
+  --color-secondary-fixed: #ffddb8;
+  --color-secondary-fixed-dim: #ffb95f;
+  --color-on-secondary-fixed: #2a1700;
+  --color-on-secondary-fixed-variant: #653e00;
+  --color-tertiary-fixed: #c9e6ff;
+  --color-tertiary-fixed-dim: #89ceff;
+  --color-on-tertiary-fixed: #001e2f;
+  --color-on-tertiary-fixed-variant: #004c6e;
+  --color-background-base: #131315;
+  --color-on-background: #e5e1e4;
+  --color-surface-variant: #353437;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Geist", monospace;
+
+  --animate-shine: shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(255, 180, 171, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 180, 171, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffb4ab, #ffb95f, #89ceff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+  animation: shine 6s linear infinite;
+}
+
+.glass-card {
+  background: rgba(32, 31, 34, 0.55);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(172, 136, 132, 0.12);
+}
+
+.text-gradient-red-amber {
+  background: linear-gradient(135deg, #ffb4ab, #ffb95f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
